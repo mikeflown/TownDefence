@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4713eb5c43d2a284cb02022e0cd5f65d, type: 3}
+  m_Name: DefaultConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfig
+  initialWheat: 50
+  harvestPerPeasant: 1
+  consumptionPerWarrior: 3
+  peasantCost: 12
+  warriorCost: 24
+  harvestInterval: 2
+  consumptionInterval: 7
+  peasantHireTime: 5
+  warriorHireTime: 4
+  attackInterval: 40
+  randomEventInterval: 180
+  baseEnemies: 2
+  enemyGrowth: 1.67
+  warriorKillRatio: 1
+  peasantKillRatio: 3
